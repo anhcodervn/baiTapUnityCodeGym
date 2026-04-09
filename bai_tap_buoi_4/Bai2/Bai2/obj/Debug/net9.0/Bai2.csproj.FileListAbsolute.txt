@@ -1,0 +1,15 @@
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\bin\Debug\net9.0\Bai2.exe
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\bin\Debug\net9.0\Bai2.deps.json
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\bin\Debug\net9.0\Bai2.runtimeconfig.json
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\bin\Debug\net9.0\Bai2.dll
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\bin\Debug\net9.0\Bai2.pdb
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.GeneratedMSBuildEditorConfig.editorconfig
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.AssemblyInfoInputs.cache
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.AssemblyInfo.cs
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.csproj.CoreCompileInputs.cache
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.sourcelink.json
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.dll
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\refint\Bai2.dll
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.pdb
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\Bai2.genruntimeconfig.cache
+D:\codegym\unity\bai_tap\bai_tap_buoi_4\Bai2\Bai2\obj\Debug\net9.0\ref\Bai2.dll
